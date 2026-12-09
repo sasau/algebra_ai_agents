@@ -1,0 +1,7 @@
+npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+java-practices-05-tic-tac-toe-reference@1.0.0 /Users/auscumlic/Development/algebra/ai-agents/course-c/_kit/_work/java05-reference-20261209/reference
+├── @playwright/test@1.65.2
+├── react-dom@19.3.1
+├── react@19.3.1
+└── vite@7.3.8
+

@@ -1,0 +1,21 @@
+{
+  "index.html": "c635d8a97806d03aed7549f36d5e88ab3eac9d3184bc35672ae25d1fb9ff73dc",
+  "package-lock.json": "31ebfa9dfe1787478526d6078aaca35981bdb0c2e94f02992f40a526362f5a5f",
+  "package.json": "fb7eaf2013c90bae44b6ed45fa00969817813e84438bdc5b01d539bab1257aa8",
+  "playwright.config.js": "ed01d7fa1d4a6440b908ec469812ff378a6ae1d169aa0294350f54bb69ea4ede",
+  "public/favicon.svg": "fb94b05927ab679e04cc9a4df7bd1b9a3df3f318485a46d07e17df927bc79bea",
+  "src/App.jsx": "a147605a0418b13e9444278e0581c904860470d9d4de6d01db9a582ac43639ea",
+  "src/components/Board.jsx": "8d72c1f11e87b7dee5da0672d39f4cc0df4acc7c391c76f4b1a4e0a7482ad78f",
+  "src/components/Mark.jsx": "12a32d877bdaab0d627fa477719f91f7ae9f73bebd956457730f3b3eafd07781",
+  "src/game/computer.js": "220ad75574e91240a76947b75b93a6989e02e071a15d669f68715fd92d41639a",
+  "src/game/reducer.js": "82af76e5235a65517994dd0bc40eaca4a53b33a587f0627e9bade56931427c69",
+  "src/game/rules.js": "2054feefbd119a35546ce7615e764b4f08e8df82e1e344839b71578dea824ada",
+  "src/main.jsx": "812ea64be06a756bf9658877f61dfa1da32d6f129c0c965edae160bcbea87a02",
+  "src/styles.css": "a0dd4735e227196ade9add55807f3f6b85db9da6cdbce69c895c2b52ffa923b5",
+  "tests/browser/game.spec.js": "c2146dd67237a442661f0e9067f0b8448eed182ca436a2dbeb1802803f72f6c7",
+  "tests/helpers/oracle.js": "7c58a356afaa17926ca301622d7bad3246db28ba6e827a59e2d750e83791cfa0",
+  "tests/unit/computer.test.js": "9036f204a3730000346c949cfac25a5e1fb2ee2123d4ba33be6f9504aed0e66a",
+  "tests/unit/reducer.test.js": "19f2af1439c312f232204194168517fccdfdf2ab2cefc385e266943f365c0360",
+  "tests/unit/rules.test.js": "2429d659d3700265119429c58bc862194dcfca8eefd3ffc8918da32b907790e6",
+  "vite.config.js": "a3001491eb197e23ae1ffc29f49a66c3586335537249f1a2bb293083e271a78a"
+}

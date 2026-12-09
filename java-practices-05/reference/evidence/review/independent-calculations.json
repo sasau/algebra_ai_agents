@@ -1,0 +1,49 @@
+{
+  "oracle": "Lo Shu magic square; triples sum to 15",
+  "reachableBoards": 5478,
+  "activeComputerTurns": 2097,
+  "fallbackCases": 265,
+  "roundResults": [
+    {
+      "name": "human win",
+      "sequence": [
+        1,
+        5,
+        8,
+        3,
+        7,
+        4,
+        9
+      ],
+      "result": "X"
+    },
+    {
+      "name": "computer win",
+      "sequence": [
+        1,
+        5,
+        2,
+        3,
+        4,
+        7
+      ],
+      "result": "O"
+    },
+    {
+      "name": "draw",
+      "sequence": [
+        1,
+        5,
+        2,
+        3,
+        7,
+        4,
+        6,
+        9,
+        8
+      ],
+      "result": "draw"
+    }
+  ],
+  "exit": 0
+}

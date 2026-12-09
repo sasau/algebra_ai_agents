@@ -1,0 +1,90 @@
+npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> java-practices-05-tic-tac-toe-reference@1.0.0 test:browser
+> npm run build && playwright test
+
+npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> java-practices-05-tic-tac-toe-reference@1.0.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 34 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.69 kB │ gzip:  0.42 kB
+dist/assets/index-CpuGPjqc.css    8.31 kB │ gzip:  2.61 kB
+dist/assets/index-CrdNLRQD.js   230.17 kB │ gzip: 72.08 kB
+✓ built in 256ms
+[WebServer] npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:61958) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+[WebServer] (node:61989) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 48 tests using 2 workers
+
+(node:61991) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:61992) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓   1 [dev-desktop] › tests/browser/game.spec.js:88:1 › first load exposes both modes, nine labelled cells and live X status (436ms)
+  ✓   2 [dev-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: X wins, terminal lock and new game (793ms)
+  ✓   3 [dev-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: O wins, terminal lock and new game (576ms)
+  ✓   5 [dev-desktop] › tests/browser/game.spec.js:104:1 › occupied cell ignores repeat clicks without skipping the other player (282ms)
+  ✓   4 [dev-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: draw, terminal lock and new game (711ms)
+  ✓   6 [dev-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: human X wins, terminal lock and restart (537ms)
+  ✓   7 [dev-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: computer O wins, terminal lock and restart (495ms)
+  ✓   9 [dev-desktop] › tests/browser/game.spec.js:125:1 › computer takes center exactly once; rapid human input cannot play O or add X (300ms)
+  ✓   8 [dev-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: draw, terminal lock and restart (548ms)
+  ✓  10 [dev-desktop] › tests/browser/game.spec.js:142:1 › reset before computer timeout cancels the old response (316ms)
+  ✓  11 [dev-desktop] › tests/browser/game.spec.js:153:1 › old pending O cannot leak into a new round already at the same move count (362ms)
+  ✓  12 [dev-desktop] › tests/browser/game.spec.js:167:1 › switching either direction clears the round and cancels pending computer work (481ms)
+  ✓  13 [dev-desktop] › tests/browser/game.spec.js:183:1 › selecting active mode preserves the round and pending computer response (370ms)
+  ✓  15 [dev-desktop] › tests/browser/game.spec.js:224:1 › all controls fit the configured mobile or desktop width without horizontal scrolling (179ms)
+  ✓  14 [dev-desktop] › tests/browser/game.spec.js:194:1 › keyboard selects mode, places a mark, preserves focus and restarts (228ms)
+(node:62393) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  16 [dev-desktop] › tests/browser/game.spec.js:242:1 › reduced motion disables the thinking animation (230ms)
+(node:62395) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  17 [dev-mobile] › tests/browser/game.spec.js:88:1 › first load exposes both modes, nine labelled cells and live X status (182ms)
+  ✓  18 [dev-mobile] › tests/browser/game.spec.js:97:3 › PvP complete round: X wins, terminal lock and new game (526ms)
+  ✓  19 [dev-mobile] › tests/browser/game.spec.js:97:3 › PvP complete round: O wins, terminal lock and new game (577ms)
+  ✓  21 [dev-mobile] › tests/browser/game.spec.js:104:1 › occupied cell ignores repeat clicks without skipping the other player (272ms)
+  ✓  20 [dev-mobile] › tests/browser/game.spec.js:97:3 › PvP complete round: draw, terminal lock and new game (704ms)
+  ✓  22 [dev-mobile] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: human X wins, terminal lock and restart (505ms)
+  ✓  23 [dev-mobile] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: computer O wins, terminal lock and restart (472ms)
+  ✓  24 [dev-mobile] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: draw, terminal lock and restart (524ms)
+  ✓  25 [dev-mobile] › tests/browser/game.spec.js:125:1 › computer takes center exactly once; rapid human input cannot play O or add X (288ms)
+  ✓  26 [dev-mobile] › tests/browser/game.spec.js:142:1 › reset before computer timeout cancels the old response (304ms)
+  ✓  27 [dev-mobile] › tests/browser/game.spec.js:153:1 › old pending O cannot leak into a new round already at the same move count (352ms)
+  ✓  28 [dev-mobile] › tests/browser/game.spec.js:167:1 › switching either direction clears the round and cancels pending computer work (456ms)
+  ✓  29 [dev-mobile] › tests/browser/game.spec.js:183:1 › selecting active mode preserves the round and pending computer response (371ms)
+  ✓  30 [dev-mobile] › tests/browser/game.spec.js:194:1 › keyboard selects mode, places a mark, preserves focus and restarts (240ms)
+  ✓  31 [dev-mobile] › tests/browser/game.spec.js:224:1 › all controls fit the configured mobile or desktop width without horizontal scrolling (171ms)
+(node:62429) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  32 [dev-mobile] › tests/browser/game.spec.js:242:1 › reduced motion disables the thinking animation (222ms)
+(node:62431) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ✓  33 [production-desktop] › tests/browser/game.spec.js:88:1 › first load exposes both modes, nine labelled cells and live X status (153ms)
+  ✓  35 [production-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: O wins, terminal lock and new game (530ms)
+  ✓  34 [production-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: X wins, terminal lock and new game (483ms)
+  ✓  37 [production-desktop] › tests/browser/game.spec.js:104:1 › occupied cell ignores repeat clicks without skipping the other player (255ms)
+  ✓  36 [production-desktop] › tests/browser/game.spec.js:97:3 › PvP complete round: draw, terminal lock and new game (630ms)
+  ✓  38 [production-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: human X wins, terminal lock and restart (481ms)
+  ✓  39 [production-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: computer O wins, terminal lock and restart (411ms)
+  ✓  40 [production-desktop] › tests/browser/game.spec.js:115:3 › computer mode complete natural round: draw, terminal lock and restart (496ms)
+  ✓  41 [production-desktop] › tests/browser/game.spec.js:125:1 › computer takes center exactly once; rapid human input cannot play O or add X (263ms)
+  ✓  42 [production-desktop] › tests/browser/game.spec.js:142:1 › reset before computer timeout cancels the old response (261ms)
+  ✓  43 [production-desktop] › tests/browser/game.spec.js:153:1 › old pending O cannot leak into a new round already at the same move count (312ms)
+  ✓  44 [production-desktop] › tests/browser/game.spec.js:167:1 › switching either direction clears the round and cancels pending computer work (414ms)
+  ✓  45 [production-desktop] › tests/browser/game.spec.js:183:1 › selecting active mode preserves the round and pending computer response (345ms)
+  ✓  47 [production-desktop] › tests/browser/game.spec.js:224:1 › all controls fit the configured mobile or desktop width without horizontal scrolling (146ms)
+  ✓  46 [production-desktop] › tests/browser/game.spec.js:194:1 › keyboard selects mode, places a mark, preserves focus and restarts (197ms)
+  ✓  48 [production-desktop] › tests/browser/game.spec.js:242:1 › reduced motion disables the thinking animation (196ms)
+
+  48 passed (13.0s)

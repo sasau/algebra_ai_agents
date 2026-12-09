@@ -1,0 +1,25 @@
+[
+  {
+    "command": [
+      "npm",
+      "ci",
+      "--offline",
+      "--cache=/tmp/java05-npm-cache",
+      "--no-audit",
+      "--no-fund"
+    ],
+    "exit": 0,
+    "seconds": 0.62,
+    "output": "install.txt"
+  },
+  {
+    "command": [
+      "npm",
+      "run",
+      "check"
+    ],
+    "exit": 0,
+    "seconds": 13.11,
+    "output": "check.txt"
+  }
+]

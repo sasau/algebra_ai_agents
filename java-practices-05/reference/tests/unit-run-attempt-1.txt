@@ -1,0 +1,61 @@
+npm warn Unknown user config "always-auth" (//artifactory.ib-ci.com/artifactory/api/npm/npm-release/:always-auth). This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> java-practices-05-tic-tac-toe-reference@1.0.0 test
+> node --test tests/unit/*.test.js
+
+✔ reachable O-turn policy: wins before blocking (0.875ms)
+✔ reachable O-turn policy: blocks immediate X win (0.082625ms)
+✔ reachable O-turn policy: takes center (0.136833ms)
+✔ reachable O-turn policy: takes first corner when center occupied (0.071459ms)
+✔ reachable O-turn policy: breaks immediate-win tie by smallest cell (0.047417ms)
+✔ reachable O-turn policy: breaks blocking tie by smallest cell (0.066583ms)
+✔ reachable O-turn policy: takes next available corner (0.045375ms)
+✔ reachable O-turn policy: uses first available edge (0.046375ms)
+✔ no computer move after X win (0.050667ms)
+✔ no computer move after O win (0.070125ms)
+✔ no computer move after draw (0.03375ms)
+✔ every reachable O turn selects an empty cell without mutation and takes available wins/blocks (20.584541ms)
+✔ new pvp round is empty with X to move (0.604333ms)
+✔ new game resets a pvp round and preserves its mode (0.106208ms)
+✔ new computer round is empty with X to move (0.28475ms)
+✔ new game resets a computer round and preserves its mode (0.053709ms)
+✔ defaults to PvP and rejects unsupported initial modes (0.156875ms)
+✔ legal move changes one cell immutably and alternates turn (0.080834ms)
+✔ occupied/out-of-range/malformed moves keep identical state (0.075417ms)
+✔ only the appropriate actor may play in each mode (0.060584ms)
+✔ worked X win round locks the terminal board, then restarts (0.162375ms)
+✔ worked O win round locks the terminal board, then restarts (0.137459ms)
+✔ worked draw round locks the terminal board, then restarts (0.079834ms)
+✔ same mode is a no-op; changing either direction starts an identified fresh round (0.050083ms)
+✔ stale round response cannot affect reset or switched game even at the same ply (0.031667ms)
+✔ stale ply and duplicate responses cannot act later in the same round (0.043917ms)
+✔ every reachable position permits exactly legal next moves and locks terminals (118.161167ms)
+✔ isolated line detection: X on winning line 1 (0.603708ms)
+✔ isolated line detection: X on winning line 2 (0.04325ms)
+✔ isolated line detection: X on winning line 3 (0.381708ms)
+✔ isolated line detection: X on winning line 4 (0.050458ms)
+✔ isolated line detection: X on winning line 5 (0.045458ms)
+✔ isolated line detection: X on winning line 6 (0.031417ms)
+✔ isolated line detection: X on winning line 7 (0.027083ms)
+✔ isolated line detection: X on winning line 8 (0.025333ms)
+✔ isolated line detection: O on winning line 1 (0.045667ms)
+✔ isolated line detection: O on winning line 2 (0.066334ms)
+✔ isolated line detection: O on winning line 3 (0.031625ms)
+✔ isolated line detection: O on winning line 4 (0.025042ms)
+✔ isolated line detection: O on winning line 5 (0.022125ms)
+✔ isolated line detection: O on winning line 6 (0.025916ms)
+✔ isolated line detection: O on winning line 7 (0.013958ms)
+✔ isolated line detection: O on winning line 8 (0.014083ms)
+✔ empty and unfinished boards have no outcome; turn follows legal mark count (0.177125ms)
+✔ ninth move win is a win before it can be called a draw (0.050166ms)
+✔ worked full board without a winning line is a draw (0.034583ms)
+✔ malformed board shapes and symbols are rejected clearly (0.169583ms)
+✔ all 5,478 reachable positions agree with an independent bit-mask outcome oracle (17.556708ms)
+ℹ tests 48
+ℹ suites 0
+ℹ pass 48
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 198.604291

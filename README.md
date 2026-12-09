@@ -12,6 +12,7 @@ algebra_ai_agents/
   java-pracitces-01/  Java Optional — create Maven project, prompts, skills, main examples and JUnit
   java-practices-02/  Java concurrency — supplied plans, narrated JUnit, thread experiments and Claude HTML explanations
   java-practices-03/       HTTP server — resumable Claude Code build, verified steps and local commits
+  java-practices-05/       React Tic-Tac-Toe — plan, build and verify local two-player/computer modes
   local-models/   Shared free local backend — Ollama tutorial, doctor, tool probe and practice tests
   ...
 ```
@@ -44,6 +45,18 @@ project outside this checkout; each verified feature gets its own local commit.
 The final design includes cookie sessions, concurrent handlers and an observed
 load check. Start with the module README and kickoff.md. The linked slides and
 portable ZIP are listed in java-practices-03/COURSE_LINKS.md.
+
+## React browser-game practice
+
+[java-practices-05](java-practices-05/README.md) is a planning-first exercise:
+students create a reviewed plan, then build a React/JavaScript Tic-Tac-Toe game
+with **player vs player** and **player vs computer** modes. The numbered folder
+continues the practice series; no Java/backend service is involved. Vite serves
+and builds the site, and the computer uses deterministic local game logic.
+The kit supplies requirements, worked acceptance cases, coordinator/builder/
+tester/verifier roles and kickoff/execute/stop/resume prompts. Students create
+the React project and tests themselves in an independent workspace. Start with
+the module README; no application implementation is included in the starter.
 
 ## Two tracks, same exercises
 
